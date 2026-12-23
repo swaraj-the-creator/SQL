@@ -1,0 +1,10 @@
+CREATE TABLE library( BOOK_NO TEXT PRIMARY KEY, BOOK_NAME TEXT, BORROW_DATE TEXT, RETURN_DATE TEXT);
+
+INSERT INTO library (BOOK_NO, BOOK_NAME, BORROW_DATE, RETURN_DATE)VALUES
+('B67', 'Diary of a wimpy kid','12-11-2026', '12-12-2026'),
+('B15', 'Tom Gates','15-06-2000', '13-02-2025'),
+('B76', 'Dragon Ball Z','05-02-2024', '13-02-2024'),
+('B96', 'Dragon Ball Super' ,'01-02-2022', '18-03-2022'),
+('B69', 'Harry Potter','15-08-2015', '15-10-2015');
+
+SELECT * FROM library;
